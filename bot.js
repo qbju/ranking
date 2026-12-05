@@ -1,7 +1,7 @@
 // bot.js
 const fs = require("fs");
 
-const studioId = "51980154";
+const studioId = "52214315";
 
 const LIMIT = 40;
 const DAY = 24 * 60 * 60 * 1000;
