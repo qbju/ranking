@@ -2,7 +2,7 @@
 
 対象: 過去24時間
 
-- コメント総数: 2167
+- コメント総数: 2166
 - 返信総数: 2436
 - 参加人数: 167
 - 平均活動数: 27.56
@@ -336,32 +336,32 @@
 **108位 AMA0806**  
 合計: 6（コメント 4 / 返信 2 / 返信された数 0 / <span style="color:red">偏差値 44.6</span>）
 
-**109位 nuuunn2**  
-合計: 5（コメント 5 / 返信 0 / 返信された数 3 / <span style="color:red">偏差値 44.4</span>）
-
-**110位 ocadachesuko**  
+**109位 ocadachesuko**  
 合計: 5（コメント 4 / 返信 1 / 返信された数 0 / <span style="color:red">偏差値 44.4</span>）
 
-**111位 lllIlIll**  
+**110位 lllIlIll**  
 合計: 5（コメント 4 / 返信 1 / 返信された数 6 / <span style="color:red">偏差値 44.4</span>）
 
-**112位 HOTATE228**  
+**111位 HOTATE228**  
 合計: 5（コメント 2 / 返信 3 / 返信された数 4 / <span style="color:red">偏差値 44.4</span>）
 
-**113位 1BlockThreeA1**  
+**112位 1BlockThreeA1**  
 合計: 5（コメント 5 / 返信 0 / 返信された数 6 / <span style="color:red">偏差値 44.4</span>）
 
-**114位 Fiyu_**  
+**113位 Fiyu_**  
 合計: 5（コメント 3 / 返信 2 / 返信された数 4 / <span style="color:red">偏差値 44.4</span>）
 
-**115位 ponzu-0923**  
+**114位 ponzu-0923**  
 合計: 4（コメント 4 / 返信 0 / 返信された数 0 / <span style="color:red">偏差値 44.1</span>）
 
-**116位 googlesho**  
+**115位 googlesho**  
 合計: 4（コメント 3 / 返信 1 / 返信された数 0 / <span style="color:red">偏差値 44.1</span>）
 
-**117位 taiga_66**  
+**116位 taiga_66**  
 合計: 4（コメント 1 / 返信 3 / 返信された数 3 / <span style="color:red">偏差値 44.1</span>）
+
+**117位 nuuunn2**  
+合計: 4（コメント 4 / 返信 0 / 返信された数 3 / <span style="color:red">偏差値 44.1</span>）
 
 **118位 perry_9696**  
 合計: 4（コメント 2 / 返信 2 / 返信された数 3 / <span style="color:red">偏差値 44.1</span>）
